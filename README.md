@@ -2,6 +2,10 @@
 
 **Assign work. Mark it done. Keep everyone in the loop.**
 
+[![Simulated Relay demo showing Alex assigning a task, Jamie marking it done, and Relay mentioning Alex in the thread](assets/relay-demo.gif)](assets/relay-demo.mp4)
+
+[Watch the 30-second demo in HD](assets/relay-demo.mp4) · Simulated Slack views with fictional teammates.
+
 Relay is a lightweight task manager for teams that want a clear owner and a clear next step, without opening another app.
 
 ## Get Relay in your Slack
